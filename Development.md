@@ -4,7 +4,7 @@ At the core of Helvellyn are the Template and Entity models. Each template descr
 
 ### @template.fields
 
-```json
+```ruby
 [
   {name: 'Title', slug: 'title', type: 'String'},
   {name: 'Content', slug: 'content', type: 'Rich Text'}
@@ -13,7 +13,7 @@ At the core of Helvellyn are the Template and Entity models. Each template descr
 
 ### @entity.data
 
-```json
+```ruby
 {
   title: 'My First Post',
   content: '<p>This is my first content entry.</p>'
