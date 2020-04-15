@@ -6,7 +6,7 @@ Welcome to the helvellyn wiki!
 2. [Models](#models)
 3. [Behind the Scenes](#behind-the-scenes)
 
-## About Helvellyn
+## About Helvellyn
 
 - [Features](https://github.com/thombruce/helvellyn/wiki/Features)
 
