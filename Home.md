@@ -1,6 +1,6 @@
 Welcome to the helvellyn wiki!
 
-## Table of Contents
+## Table of Contents
 
 1. [About Helvellyn](#about-helvellyn)
 2. [Models](#models)
