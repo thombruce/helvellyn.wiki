@@ -18,15 +18,15 @@ Welcome to the helvellyn wiki!
 
 ### Installation
 
-TODO
+- Installing Helvellyn on Heroku TODO
 
 ### Setup
 
-TODO
+- Configuring Helvellyn TODO
 
 ### Creating Content
 
-TODO
+- How to Build a Blog TODO
 
 ## Models
 
