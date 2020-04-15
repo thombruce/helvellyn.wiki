@@ -7,7 +7,7 @@ Workspaces are the first fundamental building block of Helvellyn's CMS. They pro
 | Attribute | Type    | Access |
 | --------- |:-------:| ------:|
 | id        | integer | public |
-| user_id.  | integer | public |
+| user_id   | integer | public |
 | title     | string  | public |
 | slug      | string  | public |
 | token     | token   |  admin |
