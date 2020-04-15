@@ -12,6 +12,7 @@ Welcome to the helvellyn wiki!
 
 ## Models
 
+- Users TODO
 - [Sessions](https://github.com/thombruce/helvellyn/wiki/Sessions)
 - [Workspaces](https://github.com/thombruce/helvellyn/wiki/Workspaces)
 - Templates TODO
