@@ -4,9 +4,9 @@ Welcome to the helvellyn wiki!
 
 1. [About Helvellyn](#about-helvellyn)
 2. [Getting Started](#getting-started)
-    1. [Installation](#installation)
-    2. [Setup](#setup)
-    3. [Creating Content](#creating-content)
+    - [Installation](#installation)
+    - [Setup](#setup)
+    - [Creating Content](#creating-content)
 3. [Models](#models)
 4. [Behind the Scenes](#behind-the-scenes)
 
