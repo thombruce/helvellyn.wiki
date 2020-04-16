@@ -1,15 +1,30 @@
-There's only me here for now. That doesn't mean I shouldn't start to think about best practises. In particular, we need to think about how merges to master happen and tagging them with version numbers (these are important because we now display them in the app and it could be useful for debugging errors in old versions).
+## Merging a PR
 
-## Merging to Master
+Step 1: From your project repository, bring in the changes and test.
 
-### Single Commit/PR
+```bash
+git fetch origin
+git checkout -b [branch name] origin/[branch name]
+git merge master
+```
 
-_TODO: Think about how versions will be tagged - don't forget about updating the version in package.json_
+Step 2: Bump the version in package.json based on semver.
 
-Update the version patch number in package.json. Create a tag with the new version number, e.g. 'v0.1.1'.
+```diff
+- "version": "0.1.23",
++ "version": "0.1.24",
+```
 
-### Multiple PRs
+Step 3: Merge the changes into master.
 
-We've thought about this a bit in the past: What if we reach a point where we want to package multiple PRs into a single update to master?
+```bash
+git checkout master
+git merge --no-ff [branch name]
+```
 
-In this case, we should update the version minor number in package.json and create a tag with the new version number, e.g. '0.2.0'.
+Step 4: Tag the version and push to GitHub.
+
+```bash
+git tag v0.1.24
+git push origin master
+```
