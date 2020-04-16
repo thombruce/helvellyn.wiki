@@ -23,6 +23,7 @@ Welcome to the helvellyn wiki!
 ### Setup
 
 - Configuring Helvellyn TODO
+- [Configure Emails](https://github.com/thombruce/helvellyn/wiki/Configure-Emails)
 
 ### Creating Content
 
