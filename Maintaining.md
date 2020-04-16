@@ -15,7 +15,7 @@ git checkout master
 git merge --no-ff [branch name]
 ```
 
-Step 2: Bump the version in package.json based on semver.
+Step 3: Bump the version in package.json based on semver.
 
 ```diff
 - "version": "0.1.23",
