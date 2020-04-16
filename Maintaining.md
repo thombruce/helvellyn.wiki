@@ -15,6 +15,8 @@ Step 2: Bump the version in package.json based on semver.
 + "version": "0.1.24",
 ```
 
+_Reconsider positioning of this. Perhaps it should be after the merge to master... That way branch deletion doesn't throw a warning if the updated branch isn't matching remote._
+
 Step 3: Merge the changes into master.
 
 ```bash
