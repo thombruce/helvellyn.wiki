@@ -28,5 +28,5 @@ Step 4: Tag the version and push to GitHub.
 
 ```bash
 git tag v0.1.24
-git push origin master
+git push origin master --tags
 ```
